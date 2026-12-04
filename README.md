@@ -63,9 +63,9 @@
 ### Latest commit
 
 <!-- COMMIT_START -->
-**[docs: updated README](https://github.com/wkg2673/custom-uefi/commit/a02aef5a85e47d67cdf0cabae10f948e4ea1347d)**  
-2026-11-16 · `a02aef5`  
-Repository: [wkg2673/custom-uefi](https://github.com/wkg2673/custom-uefi)
+**[docs: Improved README with clearer instructions](https://github.com/wkg2673/crystal-raider/commit/c211c5376f364f160e6a7624f522ab25fe555019)**  
+2026-12-04 · `c211c53`  
+Repository: [wkg2673/crystal-raider](https://github.com/wkg2673/crystal-raider)
 <!-- COMMIT_END -->
 
 ---

@@ -6,7 +6,7 @@
 [repo-1]: https://github.com/wkg2673/customOS
 [repo-2]: https://github.com/wkg2673/to8-Arch
 [repo-3]: https://github.com/wkg2673/custom-uefi
-[repo-4]: https://github.com/wkg2673/meridian-terminal
+[repo-4]: https://github.com/wkg2673/worldhop
 [linux]: https://github.com/torvalds/linux
 
 # <samp>&gt; Hi there! <img width="24" height="24" alt="waving" src="https://github.com/user-attachments/assets/8f3cfa65-382c-4e93-907e-961d732b0416" /> </samp>
@@ -23,8 +23,8 @@
 - **Availability:** Usually available on weekends.
 
 ### Projects I'm actively working on:
+- [![worldhop](https://img.shields.io/badge/WorldHop-repo-blue?logo=github)][repo-4] - A GeoGuessr-inspired game, made in TypeScript, HTML and CSS.
 - [![custom-uefi](https://img.shields.io/badge/Custom_UEFI-repo-blue?logo=github)][repo-3] - A tiny, custom UEFI shell written in C.
-- [![Meridian Terminal](https://img.shields.io/badge/Meridian_Terminal-repo-blue?logo=github)][repo-4] - An open-source charting and market analysis platform inspired by TradingView.
 
 ![GitHub Stats Card](https://github-stats-extended.vercel.app/api?username=wkg2673&theme=dark_github&refresh=1)
 

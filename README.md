@@ -63,8 +63,8 @@
 ### Latest commit
 
 <!-- COMMIT_START -->
-**[docs: updated README](https://github.com/wkg2673/worldhop/commit/991137843f4f305440c2c42bf132a3a2264f77eb)**  
-2026-12-06 · `9911378`  
+**[docs: updated README](https://github.com/wkg2673/worldhop/commit/3589153a50e7f7f13564914f3aa586f3e55058b8)**  
+2026-12-06 · `3589153`  
 Repository: [wkg2673/worldhop](https://github.com/wkg2673/worldhop)
 <!-- COMMIT_END -->
 

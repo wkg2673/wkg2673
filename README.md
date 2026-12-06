@@ -26,7 +26,7 @@
 - [![worldhop](https://img.shields.io/badge/WorldHop-repo-blue?logo=github)][repo-4] - A GeoGuessr-inspired game, made in TypeScript, HTML and CSS.
 - [![custom-uefi](https://img.shields.io/badge/Custom_UEFI-repo-blue?logo=github)][repo-3] - A tiny, custom UEFI shell written in C.
 
-![GitHub Stats Card](https://github-stats-extended.vercel.app/api?username=wkg2673&theme=dark_github&refresh=1)
+[![wkg2673's GitHub Stats](https://www.githubstats.tech/api/card?username=wkg2673&theme=github-dark&size=small&show_name=1&show_grade=1&show_stars=1&show_commits=1&show_prs=1&show_issues=0&show_contributed=0&show_year=1&show_top_repo=1&show_profile=0&show_top_percent=1&contrib_stars=1)](https://www.githubstats.tech)
 
 ### Languages & Technologies
 
